@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0212-word-search-ii](https://github.com/PrashantMaurya007/LeetCode/tree/master/0212-word-search-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/PrashantMaurya007/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0417-pacific-atlantic-water-flow](https://github.com/PrashantMaurya007/LeetCode/tree/master/0417-pacific-atlantic-water-flow) |
+| [0587-erect-the-fence](https://github.com/PrashantMaurya007/LeetCode/tree/master/0587-erect-the-fence) |
 | [0621-task-scheduler](https://github.com/PrashantMaurya007/LeetCode/tree/master/0621-task-scheduler) |
 | [0622-design-circular-queue](https://github.com/PrashantMaurya007/LeetCode/tree/master/0622-design-circular-queue) |
 | [0695-max-area-of-island](https://github.com/PrashantMaurya007/LeetCode/tree/master/0695-max-area-of-island) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0067-add-binary](https://github.com/PrashantMaurya007/LeetCode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/PrashantMaurya007/LeetCode/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/PrashantMaurya007/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0587-erect-the-fence](https://github.com/PrashantMaurya007/LeetCode/tree/master/0587-erect-the-fence) |
 | [0973-k-closest-points-to-origin](https://github.com/PrashantMaurya007/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 ## Recursion
 |  |
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Geometry
 |  |
 | ------- |
+| [0587-erect-the-fence](https://github.com/PrashantMaurya007/LeetCode/tree/master/0587-erect-the-fence) |
 | [0973-k-closest-points-to-origin](https://github.com/PrashantMaurya007/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 ## Binary Search Tree
 |  |
@@ -404,4 +407,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/PrashantMaurya007/LeetCode/tree/master/0069-sqrtx) |
+## Convex Hull
+|  |
+| ------- |
+| [0587-erect-the-fence](https://github.com/PrashantMaurya007/LeetCode/tree/master/0587-erect-the-fence) |
+## Polygons
+|  |
+| ------- |
+| [0587-erect-the-fence](https://github.com/PrashantMaurya007/LeetCode/tree/master/0587-erect-the-fence) |
 <!---LeetCode Topics End-->
