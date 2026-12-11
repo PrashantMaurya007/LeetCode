@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0169-majority-element](https://github.com/PrashantMaurya007/LeetCode/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/PrashantMaurya007/LeetCode/tree/master/0208-implement-trie-prefix-tree) |
 | [0355-design-twitter](https://github.com/PrashantMaurya007/LeetCode/tree/master/0355-design-twitter) |
+| [0389-find-the-difference](https://github.com/PrashantMaurya007/LeetCode/tree/master/0389-find-the-difference) |
 | [0621-task-scheduler](https://github.com/PrashantMaurya007/LeetCode/tree/master/0621-task-scheduler) |
 | [0752-open-the-lock](https://github.com/PrashantMaurya007/LeetCode/tree/master/0752-open-the-lock) |
 ## Linked List
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0211-design-add-and-search-words-data-structure](https://github.com/PrashantMaurya007/LeetCode/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0212-word-search-ii](https://github.com/PrashantMaurya007/LeetCode/tree/master/0212-word-search-ii) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/PrashantMaurya007/LeetCode/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0389-find-the-difference](https://github.com/PrashantMaurya007/LeetCode/tree/master/0389-find-the-difference) |
 | [0649-dota2-senate](https://github.com/PrashantMaurya007/LeetCode/tree/master/0649-dota2-senate) |
 | [0752-open-the-lock](https://github.com/PrashantMaurya007/LeetCode/tree/master/0752-open-the-lock) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/PrashantMaurya007/LeetCode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0169-majority-element](https://github.com/PrashantMaurya007/LeetCode/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/PrashantMaurya007/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/PrashantMaurya007/LeetCode/tree/master/0295-find-median-from-data-stream) |
+| [0389-find-the-difference](https://github.com/PrashantMaurya007/LeetCode/tree/master/0389-find-the-difference) |
 | [0621-task-scheduler](https://github.com/PrashantMaurya007/LeetCode/tree/master/0621-task-scheduler) |
 | [0973-k-closest-points-to-origin](https://github.com/PrashantMaurya007/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 ## Stack
@@ -386,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0029-divide-two-integers](https://github.com/PrashantMaurya007/LeetCode/tree/master/0029-divide-two-integers) |
 | [0067-add-binary](https://github.com/PrashantMaurya007/LeetCode/tree/master/0067-add-binary) |
+| [0389-find-the-difference](https://github.com/PrashantMaurya007/LeetCode/tree/master/0389-find-the-difference) |
 ## Simulation
 |  |
 | ------- |
